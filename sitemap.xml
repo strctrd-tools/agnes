@@ -2,10 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>
-            https://strctrd-tools.github.io/board
+            https://strctrd-tools.github.io/agnes/board
         </loc>
         <lastmod>
-            2026-12-19T22:58:36.606Z
+            2026-12-19T23:08:25.948Z
         </lastmod>
         <changefreq>
             monthly
@@ -16,24 +16,10 @@
     </url>
     <url>
         <loc>
-            https://strctrd-tools.github.io/
+            https://strctrd-tools.github.io/agnes/
         </loc>
         <lastmod>
-            2026-12-19T22:58:36.606Z
-        </lastmod>
-        <changefreq>
-            monthly
-        </changefreq>
-        <priority>
-            1.0
-        </priority>
-    </url>
-    <url>
-        <loc>
-            https://strctrd-tools.github.io/services
-        </loc>
-        <lastmod>
-            2026-12-19T22:58:36.606Z
+            2026-12-19T23:08:25.948Z
         </lastmod>
         <changefreq>
             monthly
