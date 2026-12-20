@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agnes Boards | Agnes</title>
+    <meta name="description" content="Create, organize, back up, and share persistent GridStack v14 tool layouts stored locally in IndexedDB." />
+    <meta name="google-site-verification" content="pERojlVk6FPp4kDdu7X86k8o8tOr5Ifhr8SsAsVI3dw" />
+    <link rel="canonical" href="https://strctrd-tools.github.io/agnes/board" />
+    
+    <link rel="icon" href="/agnes/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/agnes/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/agnes/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/agnes/apple-touch-icon.png" />
+    <link rel="manifest" href="/agnes/manifest.json" />
+    <meta name="theme-color" content="#156064" />
+    
+    <link rel="preload" href="/agnes/fonts/gelasio-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/agnes/fonts/DMSans-var.woff2" as="font" type="font/woff2" crossorigin />
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://strctrd-tools.github.io/agnes/board" />
+    <meta property="og:title" content="Agnes Boards | Agnes" />
+    <meta property="og:description" content="Create, organize, back up, and share persistent GridStack v14 tool layouts stored locally in IndexedDB." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Agnes Boards | Agnes" />
+    <meta name="twitter:description" content="Create, organize, back up, and share persistent GridStack v14 tool layouts stored locally in IndexedDB." />
+    <meta property="og:image" content="https://strctrd-tools.github.io/agnes/og-default.png" />
+    <meta name="twitter:image" content="https://strctrd-tools.github.io/agnes/og-default.png" />
+    
+    <!-- Optional llms.txt v2 discovery -->
+    <link rel="describedby" href="/agnes/llms.txt" />
+    <!-- <link rel="help" href="/agnes/privacy" title="Privacy Policy" />
+    <link rel="help" href="/agnes/terms" title="Terms of Service" /> -->
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Agnes",
+      "url": "https://strctrd-tools.github.io/agnes",
+      "description": "A Gamer&#x27;s Notes, Embeds &amp; Splits"
+    }
+    </script>    
+    <script type="module" crossorigin src="/agnes/assets/board-B8K8NGVn.js"></script>
+    <link rel="modulepreload" crossorigin href="/agnes/assets/main-B9KTD60Y.js">
+    <link rel="stylesheet" crossorigin href="/agnes/assets/main-DDPtpKNg.css">
+    <link rel="stylesheet" crossorigin href="/agnes/assets/board-G-XCdywQ.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  </head>
+  <body class="min-h-screen flex flex-col bg-gradient-to-b from-surface via-canvas/75 to-canvas text-ink font-sans antialiased">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-brand focus:text-surface focus:px-4 focus:py-2 focus:rounded-md">
+      Skip to content
+    </a>
+
+    <header class="sticky top-0 z-50 w-full bg-surface/85 backdrop-blur-md border-b border-brand/15">
+      <nav aria-label="Main navigation" class="mx-auto px-3 sm:px-6 py-3 flex items-center justify-between gap-2 sm:gap-4">
+    <a href="/agnes/" class="flex items-center gap-2 sm:gap-2.5 shrink-0 group">
+          <span class="logo-icon group-hover:opacity-80 transition-opacity" aria-hidden="true"></span>
+          <span class="text-base sm:text-xl font-serif font-semibold text-ink tracking-tight">Agnes</span>
+        </a>
+    
+        <div class="flex items-center gap-x-2.5 sm:gap-x-4 text-xs sm:text-sm shrink-0">
+            <button
+              type="button"
+              id="board-toolbar-toggle"
+              aria-expanded="true"
+              aria-controls="board-toolbar-panel"
+              class="inline-flex items-center gap-1 sm:gap-1.5 text-brand hover:text-ink transition-colors font-medium whitespace-nowrap cursor-pointer"
+            >
+              <span data-label>Collapse toolbar</span>
+              <svg
+                data-chevron
+                viewBox="0 0 24 24"
+                class="w-3.5 h-3.5 rotate-180 transition-transform duration-200"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div
+      id="board-volume-control"
+      class="hidden items-center gap-1.5 rounded-md border border-brand/25 bg-surface/80 px-2 py-1"
+    >
+      <button
+        id="board-mute-btn"
+        type="button"
+        aria-label="Mute sounds"
+        title="Mute sounds"
+        class="flex cursor-pointer items-center text-brand hover:text-ink"
+      >
+        <i data-lucide="volume-2" class="h-3.5 w-3.5"></i>
+      </button>
+      <input
+        id="board-volume-slider"
+        type="range"
+        min="0"
+        max="100"
+        step="5"
+        value="80"
+        aria-label="Master sound volume"
+        class="w-16 cursor-pointer accent-brand sm:w-20"
+      />
+      <span
+        id="board-volume-label"
+        class="w-8 text-right text-[11px] font-medium tabular-nums text-ink/75"
+      >80%</span>
+    </div>
+          <a
+            href="https://ko-fi.com/strctrd"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-1.5 border-l border-brand/20 pl-4 text-xs font-medium text-brand hover:text-ink transition-colors whitespace-nowrap leading-none"
+          >
+            <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+              <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+            </svg>
+            Ko-fi
+          </a>
+    
+          <div class="flex flex-col items-end border-l border-brand/20 pl-2.5 sm:pl-4 leading-tight whitespace-nowrap">
+            <span class="text-[10px] text-ink/45">&copy; 2026 Agnes</span>
+            <span class="hidden sm:block text-[10px] text-ink/45">a strctrd tool</span>
+            <a
+              href="https://ko-fi.com/strctrd"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sm:hidden text-[10px] font-medium text-brand hover:text-ink transition-colors"
+            >
+              Tip with Ko-fi
+            </a>
+          </div>
+        </div>
+      </nav>
+    
+        <div
+          id="board-toolbar-panel"
+          data-open="true"
+          aria-hidden="false"
+          class="grid grid-rows-[0fr] data-[open=true]:grid-rows-[1fr] transition-[grid-template-rows] duration-200 ease-out"
+        >
+          <div class="overflow-hidden min-h-0">
+            <div
+              id="board-toolbar-slot"
+              class="border-t border-brand/15 bg-surface/60 px-4 sm:px-6 py-2.5 flex flex-wrap items-center gap-x-4 gap-y-2"
+            >
+              <!-- Cluster 1: board switcher -->
+              <div class="flex flex-wrap items-center gap-2">
+                <select id="board-select" aria-label="Active board"
+                  class="rounded-md border border-brand/30 bg-surface px-2.5 py-1.5 text-sm font-medium text-ink focus:outline-none focus:ring-2 focus:ring-brand/40"></select>
+                <button id="new-board-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
+                  + New
+                </button>
+                <button id="rename-board-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
+                  Rename
+                </button>
+                <button id="delete-board-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-red-700 hover:text-red-700 cursor-pointer">
+                  Delete
+                </button>
+              </div>
+              
+              <span class="hidden md:block h-5 w-px bg-brand/20" aria-hidden="true"></span>
+              
+              <!-- Cluster 2: layout, media & backup -->
+              <div class="flex flex-wrap items-center gap-2">
+                <label class="text-xs font-medium text-ink/80 flex items-center gap-1.5">
+                  Mode
+                  <select id="board-mode"
+                    class="rounded-md border border-brand/30 bg-surface px-2 py-1 text-xs text-ink focus:outline-none focus:ring-2 focus:ring-brand/40">
+                    <option value="float">Float</option>
+                    <option value="top">Top</option>
+                    <option value="list">List</option>
+                    <option value="compact">Compact</option>
+                  </select>
+                </label>
+                <button id="media-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Media</button>
+                <button id="share-board-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Share & Backup</button>
+                <input id="restore-file-input" type="file" accept=".json,application/json,image/png,image/webp" class="hidden" />
+              </div>
+              
+              <!-- Cluster 3: add widget -->
+              <div class="flex items-center gap-2 sm:ml-auto">
+                <select id="add-widget-type" aria-label="Choose widget type"
+                  class="rounded-md border border-brand/30 bg-surface px-2.5 py-1.5 text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-brand/40"></select>
+                <button id="add-widget-btn" type="button"
+                  class="bg-brand text-surface px-4 py-1.5 rounded-md text-sm font-medium hover:bg-ink transition-colors cursor-pointer">
+                  + Add
+                </button>
+              </div>        </div>
+          </div>
+        </div>
+    </header>
+    <main id="main-content" class="grow w-full">
+      <section class="mx-auto px-4 sm:px-6 py-8">
+        
+        <p id="board-status" class="hidden mb-4 text-xs font-medium text-ink bg-surface/90 border border-brand/25 rounded-lg px-3.5 py-2"></p>
+      
+        <div class="grid-stack min-h-[320px]" id="agnes-board"></div>
+      </section>
+    </main>
+  </body>
+</html>
