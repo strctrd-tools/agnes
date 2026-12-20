@@ -42,9 +42,9 @@
       "description": "A Gamer&#x27;s Notes, Embeds &amp; Splits"
     }
     </script>    
-    <script type="module" crossorigin src="/agnes/assets/board-BEpM30P6.js"></script>
-    <link rel="modulepreload" crossorigin href="/agnes/assets/main-B4sgkvAO.js">
-    <link rel="stylesheet" crossorigin href="/agnes/assets/main-BG1sBoVJ.css">
+    <script type="module" crossorigin src="/agnes/assets/board-DuCiZZJr.js"></script>
+    <link rel="modulepreload" crossorigin href="/agnes/assets/main-CT2SWT1G.js">
+    <link rel="stylesheet" crossorigin href="/agnes/assets/main-D4iqaJWf.css">
     <link rel="stylesheet" crossorigin href="/agnes/assets/board-G-XCdywQ.css">
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
   </head>
@@ -125,18 +125,18 @@
             >
               <!-- Cluster 1: board switcher -->
               <div class="flex flex-wrap items-center gap-2">
-                <select
-                  id="board-select"
-                  aria-label="Active board"
-                  class="rounded-md border border-brand/30 bg-surface px-2.5 py-1.5 text-sm font-medium text-ink focus:outline-none focus:ring-2 focus:ring-brand/40"
-                ></select>
-                <button id="new-board-btn" type="button" class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
+                <select id="board-select" aria-label="Active board"
+                  class="rounded-md border border-brand/30 bg-surface px-2.5 py-1.5 text-sm font-medium text-ink focus:outline-none focus:ring-2 focus:ring-brand/40"></select>
+                <button id="new-board-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
                   + New
                 </button>
-                <button id="rename-board-btn" type="button" class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
+                <button id="rename-board-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
                   Rename
                 </button>
-                <button id="delete-board-btn" type="button" class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-red-700 hover:text-red-700 cursor-pointer">
+                <button id="delete-board-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-2.5 py-1.5 rounded-md text-xs font-medium hover:border-red-700 hover:text-red-700 cursor-pointer">
                   Delete
                 </button>
               </div>
@@ -147,41 +147,29 @@
               <div class="flex flex-wrap items-center gap-2">
                 <label class="text-xs font-medium text-ink/80 flex items-center gap-1.5">
                   Mode
-                  <select
-                    id="board-mode"
-                    class="rounded-md border border-brand/30 bg-surface px-2 py-1 text-xs text-ink focus:outline-none focus:ring-2 focus:ring-brand/40"
-                  >
+                  <select id="board-mode"
+                    class="rounded-md border border-brand/30 bg-surface px-2 py-1 text-xs text-ink focus:outline-none focus:ring-2 focus:ring-brand/40">
                     <option value="float">Float</option>
                     <option value="top">Top</option>
                     <option value="list">List</option>
                     <option value="compact">Compact</option>
                   </select>
                 </label>
-              
-                <button id="share-board-btn" type="button" class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
-                  Copy Share Link
-                </button>
-                <button id="backup-btn" type="button" class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
-                  Backup JSON
-                </button>
-                <button id="restore-btn" type="button" class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">
-                  Restore JSON
-                </button>
-                <input id="restore-file-input" type="file" accept=".json,application/json" class="hidden" />
+                <button id="share-board-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Share</button>
+                <button id="backup-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Backup</button>
+                <button id="restore-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Import</button>
+                <input id="restore-file-input" type="file" accept=".json,application/json,image/png,image/webp" class="hidden" />
               </div>
               
               <!-- Cluster 3: add widget -->
               <div class="flex items-center gap-2 sm:ml-auto">
-                <select
-                  id="add-widget-type"
-                  aria-label="Choose widget type"
-                  class="rounded-md border border-brand/30 bg-surface px-2.5 py-1.5 text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-brand/40"
-                ></select>
-                <button
-                  id="add-widget-btn"
-                  type="button"
-                  class="bg-brand text-surface px-4 py-1.5 rounded-md text-sm font-medium hover:bg-ink transition-colors cursor-pointer"
-                >
+                <select id="add-widget-type" aria-label="Choose widget type"
+                  class="rounded-md border border-brand/30 bg-surface px-2.5 py-1.5 text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-brand/40"></select>
+                <button id="add-widget-btn" type="button"
+                  class="bg-brand text-surface px-4 py-1.5 rounded-md text-sm font-medium hover:bg-ink transition-colors cursor-pointer">
                   + Add
                 </button>
               </div>        </div>
