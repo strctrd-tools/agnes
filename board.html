@@ -42,9 +42,9 @@
       "description": "A Gamer&#x27;s Notes, Embeds &amp; Splits"
     }
     </script>    
-    <script type="module" crossorigin src="/agnes/assets/board-DuCiZZJr.js"></script>
-    <link rel="modulepreload" crossorigin href="/agnes/assets/main-CT2SWT1G.js">
-    <link rel="stylesheet" crossorigin href="/agnes/assets/main-D4iqaJWf.css">
+    <script type="module" crossorigin src="/agnes/assets/board-B8K8NGVn.js"></script>
+    <link rel="modulepreload" crossorigin href="/agnes/assets/main-B9KTD60Y.js">
+    <link rel="stylesheet" crossorigin href="/agnes/assets/main-DDPtpKNg.css">
     <link rel="stylesheet" crossorigin href="/agnes/assets/board-G-XCdywQ.css">
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
   </head>
@@ -83,7 +83,34 @@
                 <path d="m6 9 6 6 6-6" />
               </svg>
             </button>
-    
+            <div
+      id="board-volume-control"
+      class="hidden items-center gap-1.5 rounded-md border border-brand/25 bg-surface/80 px-2 py-1"
+    >
+      <button
+        id="board-mute-btn"
+        type="button"
+        aria-label="Mute sounds"
+        title="Mute sounds"
+        class="flex cursor-pointer items-center text-brand hover:text-ink"
+      >
+        <i data-lucide="volume-2" class="h-3.5 w-3.5"></i>
+      </button>
+      <input
+        id="board-volume-slider"
+        type="range"
+        min="0"
+        max="100"
+        step="5"
+        value="80"
+        aria-label="Master sound volume"
+        class="w-16 cursor-pointer accent-brand sm:w-20"
+      />
+      <span
+        id="board-volume-label"
+        class="w-8 text-right text-[11px] font-medium tabular-nums text-ink/75"
+      >80%</span>
+    </div>
           <a
             href="https://ko-fi.com/strctrd"
             target="_blank"
@@ -143,7 +170,7 @@
               
               <span class="hidden md:block h-5 w-px bg-brand/20" aria-hidden="true"></span>
               
-              <!-- Cluster 2: layout & backup -->
+              <!-- Cluster 2: layout, media & backup -->
               <div class="flex flex-wrap items-center gap-2">
                 <label class="text-xs font-medium text-ink/80 flex items-center gap-1.5">
                   Mode
@@ -155,12 +182,10 @@
                     <option value="compact">Compact</option>
                   </select>
                 </label>
+                <button id="media-btn" type="button"
+                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Media</button>
                 <button id="share-board-btn" type="button"
-                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Share</button>
-                <button id="backup-btn" type="button"
-                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Backup</button>
-                <button id="restore-btn" type="button"
-                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Import</button>
+                  class="border border-brand/30 bg-surface/80 text-brand px-3 py-1.5 rounded-md text-xs font-medium hover:border-ink hover:text-ink cursor-pointer">Share & Backup</button>
                 <input id="restore-file-input" type="file" accept=".json,application/json,image/png,image/webp" class="hidden" />
               </div>
               
@@ -181,7 +206,7 @@
         
         <p id="board-status" class="hidden mb-4 text-xs font-medium text-ink bg-surface/90 border border-brand/25 rounded-lg px-3.5 py-2"></p>
       
-        <div class="grid-stack min-h-[320px]" id="timer-board"></div>
+        <div class="grid-stack min-h-[320px]" id="agnes-board"></div>
       </section>
     </main>
   </body>
